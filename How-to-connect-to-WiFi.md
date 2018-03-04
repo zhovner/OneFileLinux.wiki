@@ -1,7 +1,7 @@
 # How to connect to WiFi from command line
 
 #### Start wpa_supplicant service
-This will automatically enabling all wireless interfaces
+This will automatically enabling all wireless interfaces  
 `$ /etc/init.d/wpa_supplicant start`
 
 #### Run wpa_supplicant interactive console
