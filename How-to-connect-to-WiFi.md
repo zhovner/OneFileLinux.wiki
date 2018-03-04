@@ -20,7 +20,7 @@ $ wpa_cli
 > set_network 0 ssid "MYSSID"
 
 # For encrypted network
-> set_network 0 psk "passphrase"
+> set_network 0 psk "MyPa$$word123"
 
 # For open network
 > set_network 0 key_mgmt NONE
