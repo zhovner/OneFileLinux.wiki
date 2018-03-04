@@ -31,7 +31,7 @@ $ wpa_cli
 ```
 
 #### Request ip address via DHCP 
-udhcpc -i wlan0
+`udhcpc -i wlan0`
 
 #### Or assing ip address manually
-ip addr del 192.0.2.10/24 dev wlan0
+`ip addr del 192.168.0.2/24 dev wlan0`
